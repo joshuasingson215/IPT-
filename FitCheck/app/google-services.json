@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1007479489521",
+    "project_id": "fitcheck-450c5",
+    "storage_bucket": "fitcheck-450c5.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1007479489521:android:0267dd511ac7dbf228fa50",
+        "android_client_info": {
+          "package_name": "com.flowsmart.fitcheck"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDpVZWEcKhm_oSvsAzYOUI0mQx_B5pNXy4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
